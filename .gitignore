@@ -1,0 +1,25 @@
+# macOS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python caches & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# Large simulation arrays (upload to GitHub Releases instead)
+*.npz
+!results/simulation/real_eth_test_gjr.npz
+
+# Large regenerable parquet samples (48.5 MB + 15.6 MB)
+data/processed/train_sample.parquet
+data/processed/test_sample.parquet
+
+# Duplicate / archive clutter
+legacy/
+flagship*.zip

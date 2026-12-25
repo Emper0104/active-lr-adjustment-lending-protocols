@@ -1,0 +1,31 @@
+{
+  "model": "gjr_fhs",
+  "s0": 2831.403564453125,
+  "train_rows": 2178,
+  "n_paths": 10000,
+  "n_cols": 366,
+  "n_transitions": 365,
+  "includes_s0": true,
+  "axis_order": "(n_paths, n_cols)",
+  "dtype": "float32",
+  "vol_paths_source": "gjr_garch_conditional_vol_causal",
+  "annualization_days": 365,
+  "seed": 42,
+  "gjr_params": {
+    "s0": 2831.403564453125,
+    "mu_daily": 0.0,
+    "omega": 1.65179574322233e-05,
+    "alpha": 0.08821645523596207,
+    "gamma": 0.031217540965249195,
+    "beta": 0.8874151930974097,
+    "persistence": 0.9912404188159963,
+    "eta": 3.4651608848027813,
+    "lam": -0.01841173558588412,
+    "initial_annual_vol": 0.7492989501269859,
+    "unconditional_annual_vol": 0.8296271048457563,
+    "n_std_resid": 2177,
+    "zero_drift": true,
+    "convergence_flag": 0
+  },
+  "shock_type": "fhs"
+}

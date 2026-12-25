@@ -1,0 +1,14 @@
+{
+  "model": "gbm_zero_drift_normal",
+  "s0": 2827.069091796875,
+  "train_end": "2025-12-18",
+  "n_paths": 10000,
+  "n_cols": 366,
+  "n_transitions": 365,
+  "includes_s0": true,
+  "axis_order": "(n_paths, n_cols)",
+  "dtype": "float32",
+  "vol_paths_window": 10,
+  "annualization_days": 365,
+  "seed": 42
+}
