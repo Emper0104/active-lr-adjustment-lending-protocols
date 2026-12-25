@@ -94,7 +94,41 @@ Số liệu tóm tắt giữa chính sách **PPO (`ppo_lbd5`)** và mốc cơ s�
 ├── sandbox/                                   # Bản nháp / mô hình đối chiếu cũ
 
 ```
+### 5. Hướng dẫn cài đặt & chạy nhanh
 
+```bash
+# 1. Clone repo
+git clone https://github.com/Emper0104/active-lr-adjustment-lending-protocols.git
+cd active-lr-adjustment-lending-protocols
+
+# 2. Tạo môi trường ảo (khuyến nghị Python 3.11; dự án phát triển trên Python 3.11.0)
+python3 -m venv .venv
+source .venv/bin/activate        # macOS / Linux
+# .venv\Scripts\activate         # Windows
+
+# 3. Cài đặt thư viện
+pip install --upgrade pip
+pip install -r requirements.txt
+
+# 4. Mở Jupyter để chạy tuần tự 1_Data -> 2_MC_simulation_sandbox -> 3_RL_V2
+jupyter notebook
+```
+
+*Lưu ý khi chỉ muốn kiểm tra kết quả PPO đã lưu:* Bạn có thể tải trực tiếp các trọng số `results/ppo/v2_gjr_fhs/ppo_lbd5/best_model.zip` kèm `best_norm.pkl` (luôn đi theo cặp để đồng bộ chuẩn hóa `VecNormalize`).
+
+---
+
+### 6. Hướng phát triển & Tài liệu tham khảo
+
+* **Hướng mở rộng (Roadmap):** Tích hợp script keeper bằng `Web3.py` để đẩy tham số $\text{LR}_t$ từ mô hình PPO đã huấn luyện lên smart contract Solidity trên testnet (Sepolia), bổ sung đa tài sản thế chấp (như wstETH, USDC/RWAs) và mô hình hóa thanh khoản DEX biến động theo thời gian thực khi thị trường sụp đổ.
+* **Tài liệu & mã nguồn tham khảo:**
+  * Glosten, L. R., Jagannathan, R., & Runkle, D. E. (1993). *On the Relation between the Expected Value and the Volatility of the Nominal Excess Return on Stocks*. Journal of Finance.
+  * Barone-Adesi, G., Giannopoulos, K., & Vosper, L. (1999). *VaR without correlations for portfolios of derivative securities* (Filtered Historical Simulation).
+  * Merton, R. C. (1976). *Option pricing when underlying stock returns are discontinuous* (Jump-Diffusion).
+  * MIT OCW 6.0002 — *Introduction to Computational Thinking and Data Science*.
+  * Một phần cấu trúc vector hóa GBM & rủi ro đuôi cơ bản (`src/simulation.py`, `src/risk.py`) được phát triển từ nền tảng mã nguồn mở `jovanshernandez/monte-carlo-stock-sim` và điều chỉnh sang chuẩn 365 ngày cho tiền mã hóa.
+
+-----------------
 
 
 ## English
