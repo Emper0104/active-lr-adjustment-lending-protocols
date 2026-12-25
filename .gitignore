@@ -23,3 +23,6 @@ data/processed/test_sample.parquet
 # Duplicate / archive clutter
 legacy/
 flagship*.zip
+
+# Local specs only
+specs/
