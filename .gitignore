@@ -26,3 +26,6 @@ flagship*.zip
 
 # Local specs only
 specs/
+
+# Local docs only
+docs/
